@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-F45 Training is a global fitness community specializing in innovative, high‑intensity group workouts that are fast, fun, and results‑driven. Founded in 2013 in Australia, it now operates thousands of studios worldwide, offering cardio, resistance, hybrid, recovery, and specialty programs like HYROX and Peak500. Members benefit from a supportive community, personalized nutrition guidance, and a constantly evolving workout library designed to keep every session unique.
+F45 Training is a global fitness community specializing in innovative, high‑intensity group workouts that are fast, fun, and results‑driven. It offers a variety of workout styles—including cardio, resistance, hybrid, recovery, HYROX, PEAK500, Lionheart, and the F45 Challenge—delivered in studios worldwide. Members benefit from a vast content library of thousands of unique training movements, a supportive group environment, and flexible class schedules, all aimed at helping individuals achieve their health and fitness goals.
 
-**Areas:** Company · Fitness · GroupWorkouts · Health · Global
+**Areas:** Fitness · GroupWorkouts · Health · Wellness · Global
 
 ## F45 Training on APIs.io
 
@@ -86,7 +86,7 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://f45training.com)
+- [Website](https://f45training.com/)
 - [Blog](https://f45training.com/blog/)
 - [Terms of service](https://f45training.com/terms/)
 - [Privacy policy](https://f45training.com/privacy-policy/)
